@@ -358,12 +358,21 @@ button {
 
 /* ── صفحه‌ی عنوان ── */
 .title-screen {
+  --line: rgba(255, 214, 214, 0.5);
+  --accent: #8f1520;
+  --accent-soft: #ffd6d6;
+  --text: #601019;
+  --muted: #ffe0e0;
   cursor: default;
+  background: #a81725;
+}
+.title-screen .bg {
+  filter: grayscale(1);
 }
 .title-vignette {
   position: absolute;
   inset: 0;
-  background: linear-gradient(270deg, rgba(229, 245, 255, 0.97) 0%, rgba(212, 237, 255, 0.75) 45%, rgba(198, 229, 250, 0.12) 75%);
+  background: linear-gradient(270deg, rgba(143, 14, 30, 0.98) 0%, rgba(190, 28, 45, 0.9) 45%, rgba(145, 12, 28, 0.65) 100%);
 }
 .title-block {
   position: absolute;
@@ -381,15 +390,23 @@ button {
   font-weight: 400;
   font-size: 13cqh;
   line-height: 1.1;
-  color: #135984;
+  color: #fff1e8;
   text-shadow:
-    0 0 3cqh rgba(255, 255, 255, 0.8),
-    0 0.5cqh 0 #a7d6f3;
+    0 0 3cqh rgba(255, 151, 130, 0.3),
+    0 0.5cqh 0 #710b18;
 }
 .game-subtitle {
   margin: 0 0 3cqh;
   font-size: 3cqh;
-  color: #376580;
+  color: #ffe0e0;
+}
+.title-screen .btn {
+  color: var(--text);
+  background: rgba(255, 235, 231, 0.94);
+}
+.title-screen .btn:hover,
+.title-screen .btn:focus-visible {
+  background: var(--accent-soft);
 }
 .title-foot {
   position: absolute;
